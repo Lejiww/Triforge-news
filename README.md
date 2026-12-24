@@ -1,11 +1,11 @@
 # Triforge news
 
 What the [Triforge](https://github.com/Lejiww/Triforge) launcher shows on its home page, and the version it
-announces. The launcher reads one file, `news.json`, from the `main` branch of this repository:
+announces. Triforge is a fan-made project with no link to Nintendo. The launcher reads one file, `news.json`, from the `main` branch of this repository:
 
     https://raw.githubusercontent.com/Lejiww/Triforge-news/main/news.json
 
-A change pushed to `main` is seen by every launcher at its next start. With no internet, the launcher shows the
+A change pushed to `main` is seen by the launchers at their next start (GitHub may take a few minutes). With no internet, the launcher shows the
 last copy it read, or the one it was built with.
 
 ## news.json
@@ -28,7 +28,7 @@ last copy it read, or the one it was built with.
 
 1. Add an object at the top of `items`:
    - `date`: the day, as `2026-12-24`. The launcher shows the five newest.
-   - `kind`: `Update`, `Dev log` or `News` (shown above the title).
+   - `kind`: `Release`, `Update`, `Dev log` or `News` (shown above the title).
    - `title`: a few words.
    - `text`: one or two sentences, in plain words. No marketing tone, no technical terms.
    - `link` (optional): an `https` address opened in the player's browser when they click the item.
