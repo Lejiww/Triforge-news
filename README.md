@@ -27,7 +27,7 @@ last copy it read, or the one it was built with.
 ## Publishing a news item
 
 1. Add an object at the top of `items`:
-   - `date`: the day, as `2026-12-24`. The launcher shows the five newest.
+   - `date`: the day, as `2026-12-24`. The launcher shows the five newest (three on a phone); **Older news** opens the whole list, so keep the old items.
    - `kind`: `Release`, `Update`, `Dev log` or `News` (shown above the title).
    - `title`: a few words.
    - `text`: one or two sentences, in plain words. No marketing tone, no technical terms.
