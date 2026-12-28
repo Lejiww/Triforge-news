@@ -1,11 +1,36 @@
 {
  "latest": {
-  "version": "1.0.7",
+  "version": "1.0.8",
   "date": "2026-12-28",
   "url": "https://github.com/Lejiww/Triforge/releases/latest",
-  "notes": "An open world with fewer borders, a speed test and a benchmark, pictures of 32:9, your profiles in the folder you choose, terrains painted in the GD Editor, and many corrections of what you reported."
+  "notes": "Triforge in Russian, Arrghus back in his fight in the Randomizer, an open world that keeps its scenery around Link, and a launcher that always fits your screen."
  },
  "items": [
+  {
+   "date": "2026-12-28",
+   "kind": "Release",
+   "title": "Triforge 1.0.8",
+   "text": "Triforge speaks Russian: the launcher and every menu, by Krystovirus, who also made Chief-Net's Russian translation of the game playable from your own ROM. In a Randomizer seed with shuffled bosses, Arrghus no longer swims off the screen, and Trinexx and Kholdstare have their real shells in every dungeon. The pots no longer shine like torches while Link falls into their room. By Ficus117: the open world keeps the right scenery around Link when he dies or falls, a new option lets A read the ancient texts once he has the Book of Mudora, and the map shows the buttons you chose. The launcher's window always fits your screen, and the GD Editor gives a name to every sheet of graphics. A big thank you to Ficus117 and Krystovirus, who made a good part of this version, and to codebibi, cerebralhawks4544, EmuRunner8356, Foxegory5 and Jared for their reports and ideas!",
+   "lead": "Triforge in Russian, Arrghus back in his fight, and an open world that keeps its scenery around Link.",
+   "new": [
+    "Triforge in Russian, by Krystovirus: the launcher and every menu, chosen by itself when your system is in Russian. Chief-Net's Russian translation of the game can be played too, from your own ROM.",
+    "Options, Game file: Automatic translation, by Ficus117, an idea of Foxegory5. Once Link has the Book of Mudora, A reads the ancient texts whatever item is in his hand.",
+    "GD Editor (a pre-alpha demo): every sheet of graphics has its name, the search finds them, and Link's swords and shields are shown in their real colors."
+   ],
+   "better": [
+    "Consoles with two screens, by Krystovirus: the second screen is found by itself on more of them, such as the Retroid Pocket Duo, whatever language they are in.",
+    "Under the HD map and in the bug report, the help shows the buttons you chose, on the keyboard or the controller you are using (Ficus117).",
+    "Launcher: F11 or Alt+Enter makes it fill the screen, and brings it back."
+   ],
+   "fixed": [
+    "Randomizer, with shuffled bosses: Arrghus no longer swims off the screen when he stays in his own room.",
+  "Randomizer, with shuffled bosses: Trinexx and Kholdstare have their real shells in every dungeon, and Trinexx's no longer comes back over the chests of Ganon's Tower. The mod itself needs no update.",
+    "Open world, by Ficus117: the right scenery stays around Link when he dies, falls into a hole or leaves the game outdoors.",
+    "HD lights: the pots no longer shine like torches for a moment when Link falls, or takes the stairs, into their room, as in the Tower of Hera.",
+  "Launcher: its window always fits your screen, even a small one."
+   ],
+   "thanks": "A big thank you to Ficus117 and Krystovirus, who made a good part of this version, and to codebibi, cerebralhawks4544, EmuRunner8356, Foxegory5 and Jared for their reports and ideas!"
+  },
   {
    "date": "2026-12-28",
    "kind": "Release",
