@@ -1,11 +1,45 @@
 {
  "latest": {
-  "version": "1.0.6",
-  "date": "2026-12-27",
+  "version": "1.0.7",
+  "date": "2026-12-28",
   "url": "https://github.com/Lejiww/Triforge/releases/latest",
-  "notes": "Your picture in one choice (Fast, Balanced, Beautiful), your phone held upright, a second screen, the size of the HUD, and many corrections of what you reported."
+  "notes": "An open world with fewer borders, a speed test and a benchmark, pictures of 32:9, your profiles in the folder you choose, terrains painted in the GD Editor, and many corrections of what you reported."
  },
  "items": [
+  {
+   "date": "2026-12-28",
+   "kind": "Release",
+   "title": "Triforge 1.0.7",
+   "text": "The open world, by Beardmo, goes into the Lost Woods, Skull Woods and the swamp without a transition. The options measure your device and say what to change (speed test by Ficus117, benchmark by Beardmo). Pictures of 32:9, large numbers, your items in a line while you hold L or R. The launcher keeps your profiles in the folder you choose, starts one straight from Steam, and can speak your language. The Randomizer opens Archipelago's beta, and the GD Editor paints whole terrains, by SageAzakaela. Many corrections: your mods keep their data after an automatic save, no more stop in front of Ganon's Tower, the sounds, the lights. A big thank you to Beardmo, Ficus117, Crono and SageAzakaela, who made or found a good part of this version, and to all of you who reported these bugs!",
+   "lead": "An open world with fewer borders, new tools for your device and your maps, and many corrections of what you reported.",
+   "new": [
+    "Open world, by Beardmo: you walk into the Lost Woods, Skull Woods and the swamp without a transition, and their fog and rain stay where they belong.",
+    "Options, System: the speed test, by Ficus117, says which picture suits your device. The benchmark, by Beardmo, plays again a passage you recorded, measures it and says what to change.",
+    "Pictures of 32:9, large numbers for your rupees, bombs, arrows and keys, and your items in a line while you hold L or R.",
+    "Consoles with two screens, by Ficus117: large items to touch, a map that slides from one zoom to the next, and the HUD on the screen you choose.",
+    "Launcher: your profiles in the folder you choose (OneDrive, iCloud Drive, Dropbox), a profile started straight from Steam, and Triforge's menus in your language as soon as one of you translates them.",
+    "Browse: clear kinds of mods, what is new in each one, and its number of downloads.",
+    "Randomizer 2.1.0: the games of Archipelago's beta of A Link to the Past, alone or online. Link sprite swap 1.1.0: more than 500 sprites of alttpr.com, chosen in its own screen.",
+    "GD Editor (a pre-alpha demo), by SageAzakaela: a brush that grows a terrain with its borders, and sand, mud or gravel painted into the ground. Also the size of a character, tiles of any place of the game, and your own maps imported and exported."
+   ],
+   "better": [
+    "Pictures come more evenly on fast screens (144 Hz).",
+    "Small phones: much less memory used for each picture, lighter water and lights.",
+    "Flatpak: install this version over yours one last time. Your software center brings the next ones."
+   ],
+   "fixed": [
+    "Your mods keep their data when an automatic save is taken up again: Living World no longer starts anew, the Randomizer's tracker no longer goes blank.",
+    "The game no longer stands still in front of Ganon's Tower.",
+    "Open Dungeons: stairs, falls and warps take Link where they should.",
+    "The sounds that crackled or rang wrong: the wind of the Dark World's forest, a sliding wall, the crystal of a boss. The music comes back after an automatic save.",
+    "HD effects: red soldiers and flowers no longer shine like fires, the water stays off the walls of the Swamp Palace, the fog of the Lost Woods stays on the ground.",
+    "Nintendo's controllers on Bluetooth: a button held is no longer let go after three seconds.",
+    "The soldier with a cannon is back: he was invisible, and his room stayed shut.",
+    "Open world: the heart pieces you took no longer come back.",
+    "Steam Deck: a bug report is saved in Downloads. Windows: the launcher enlarged no longer hides the taskbar."
+   ],
+   "thanks": "A big thank you to Beardmo, Ficus117, Crono and SageAzakaela, who made or found a good part of this version, and to all of you who reported these bugs!"
+  },
   {
    "date": "2026-12-27",
    "kind": "Release",
