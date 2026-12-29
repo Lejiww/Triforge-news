@@ -1,11 +1,48 @@
 {
  "latest": {
-  "version": "1.0.8",
-  "date": "2026-12-28",
+  "version": "1.0.9",
+  "date": "2026-12-29",
   "url": "https://github.com/Lejiww/Triforge/releases/latest",
-  "notes": "Triforge in Russian, Arrghus back in his fight in the Randomizer, an open world that keeps its scenery around Link, and a launcher that always fits your screen."
+  "notes": "Play Parallel Worlds in Triforge, brought here by Crono, and Triforge in Simplified Chinese and Spanish."
  },
  "items": [
+  {
+   "date": "2026-12-29",
+   "kind": "Release",
+   "title": "Triforge 1.0.9",
+   "text": "You can now play Parallel Worlds in Triforge, thanks to Crono: the well-known ROM hack with another Hyrule, another Dark World, new dungeons and a new story, with the HD effects, the wide picture, the open world and most of your mods. You need your own USA ROM and the authors' patch 1.23: neither of them is in Triforge. Open Game data, + Add game data, drop the patch, then choose Parallel Worlds in a profile. Triforge also speaks Simplified Chinese (libuqian), Spanish (Gabriel160805) and Latin American Spanish (ItsH3x). The GD Editor, still a pre-alpha demo, paints landscapes and makes villages, dungeons and whole worlds (SageAzakaela). Link can be left-handed, and the launcher tells you before you play when one of your mods has a new version (Beardmo). The options are easier to use, in the game and in the launcher. A huge thank you to Crono, Beardmo, SageAzakaela, Ficus117, Krystovirus, libuqian, Gabriel160805 and ItsH3x, who made a great part of this version!",
+   "lead": "Play Parallel Worlds in Triforge, a whole new Hyrule made by fans, brought here by Crono.",
+   "new": [
+    "Parallel Worlds, by Crono: another Hyrule, another Dark World, new dungeons and a new story, with the HD effects, the wide picture, the open world and most of your mods. It is known to be much harder than the original.",
+    "To play it: your own USA ROM and the authors' patch 1.23, neither of them is in Triforge. Open Game data, + Add game data, drop the patch, then choose Parallel Worlds in a profile. It has its own three game files.",
+    "Triforge in Simplified Chinese (libuqian), Spanish (Gabriel160805) and Latin American Spanish (ItsH3x). Their newest texts are still in English.",
+    "GD Editor (a pre-alpha demo), by SageAzakaela: paint paths, lakes, hills and forests, put up buildings, have a village, a dungeon, a cave or a whole world made for you, and see all your maps side by side.",
+    "Options, Game file: Left-handed Link, by Beardmo. The sword always in his left hand, the shield on his right arm.",
+    "At the first press of a controller Triforge does not know, it asks where its A, B, X and Y are, by Krystovirus.",
+    "Before you play, the launcher tells you when one of your mods has a new version, by Beardmo.",
+    "For mod makers, by Beardmo: weapons, quests, companions, random floors, loot, perks, elements, traits, fights in waves, maps from Tiled and drawings from Aseprite."
+   ],
+   "better": [
+    "The options, in the game, in the mods and in the launcher: a list opens to choose a resolution, the volume is a bar you drag, and the picture beside each option shows what it really does.",
+    "Launcher: from a mod's page, a button takes you back to your list, right where you were.",
+    "The achievements' card is smaller, slides in at the right and stays clear of your mods' messages.",
+    "GD Editor: choose what hides in any pot, and under the bushes and rocks of your own maps.",
+    "Triforge.exe opens the launcher by itself.",
+    "A benchmark comes with Triforge, by Beardmo.",
+    "A controller with no right stick: hold L and R for half a second to open the pause menu."
+   ],
+   "fixed": [
+    "Open world: the Lost Woods' song comes in and fades out as it should.",
+    "Launcher: every size of your screen is offered again.",
+    "Wide picture: no more black strips while it scrolls between two rooms, joined caves stay in the middle, and the blocks of the Cane of Somaria stay in sight (Beardmo).",
+    "In 32:9, the weathervane's bird leaves and gives Link back (Ficus117).",
+    "Walking on after the mirror no longer scrolls for ever (Crono).",
+    "\"Untouched\" is no longer given after a fairy brought Link back, and a save state no longer loses it.",
+    "Japanese game: the mods' questions and the \"where to start\" menu are at their place.",
+    "The speed test stops at what a device with little memory can take."
+   ],
+   "thanks": "A huge thank you to Crono, who brought Parallel Worlds to Triforge, and to Beardmo, SageAzakaela, Ficus117, Krystovirus, libuqian, Gabriel160805 and ItsH3x, who made a great part of this version! Thanks also to ArkavaKio, Castinatrix, cerebralhawks4544, Gothman666, HIGHFLIII, Jared, Kionea, NeoSephiroth and The_nerd_hinox for their reports."
+  },
   {
    "date": "2026-12-28",
    "kind": "Release",
