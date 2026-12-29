@@ -1,11 +1,31 @@
 {
  "latest": {
-  "version": "1.10.0",
+  "version": "1.10.1",
   "date": "2026-12-29",
   "url": "https://github.com/Lejiww/Triforge/releases/latest",
-  "notes": "The new Steam Controller without Steam, a round stick on phones, music packs added from the game, and many fixes."
+  "notes": "Your ROM is accepted whatever the language of your system, and the game can be played in simplified Chinese."
  },
  "items": [
+  {
+   "date": "2026-12-29",
+   "kind": "Release",
+   "title": "Triforge 1.10.1",
+   "text": "Triforge 1.10.1 is a small version, right after 1.10.0, because some players could not play at all. Your ROM is accepted whatever the language of your system: in Swedish, Norwegian, Finnish, Arabic, Hebrew, Persian and others, the launcher answered \"Something went wrong\". Triforge now plays the game in simplified Chinese, from the fan translation of Japan 1.0 (libuqian). In Parallel Worlds, HD water no longer covers the floors, the pits and the spikes (Crono). In 32:9, the heart of a boss made of several pieces (Kholdstare, the Armos Knights, the Lanmolas) no longer falls before the last piece is beaten. As a bunny, the mirror and the bottles work on the extra item buttons (X, L and R) too, not only on Y. A creature a mod makes bigger or smaller can be hit in the rooms a mod adds (Crono). For modders: gde-mcp, by Crono, an MCP server that draws sprites, makes monsters, bosses and effects, tries them in the real game and packs the mod. It came with 1.10.0, whose notes forgot it. Thank you Dimlore, who found the bug and its cause, Crono, libuqian, and Beardmo, whose BeardBot confirmed it!",
+   "lead": "A small version, right after 1.10.0: your ROM is accepted whatever the language of your system, and the game can be played in simplified Chinese.",
+   "new": [
+    "The game in simplified Chinese, by libuqian: Triforge plays the Chinese fan translation of Japan 1.0 (the ROM of 2 MB), with its texts, its names and its menus.",
+    "For modders: gde-mcp, by Crono, an MCP server that draws sprites, makes monsters, bosses and effects, tries them in the real game and packs the mod. It came with 1.10.0, whose notes forgot it."
+   ],
+   "better": [],
+   "fixed": [
+    "Your ROM is accepted whatever the language of your system. In Swedish, Norwegian, Finnish, Arabic, Hebrew, Persian and others, the launcher answered \"Something went wrong\" for every ROM.",
+    "Parallel Worlds: HD water no longer covers the floors, the walls, the pits and the spikes of some rooms.",
+    "In 32:9, the heart of a boss made of several pieces (Kholdstare, the Armos Knights, the Lanmolas) no longer falls before the last piece is beaten.",
+    "As a bunny, the mirror and the bottles work on the extra item buttons (X, L and R) too, not only on Y.",
+    "For mods: a creature made bigger or smaller can be hit in the rooms a mod adds."
+   ],
+   "thanks": "Thank you Dimlore, who found the bug and its cause, Crono for the water and the creatures, libuqian for the Chinese version of the game, Beardmo, whose BeardBot confirmed the bug in a few minutes, and ArkavaKio, Gothman666 and Azzco for their recordings."
+  },
   {
    "date": "2026-12-29",
    "kind": "Release",
