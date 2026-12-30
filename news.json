@@ -1,11 +1,60 @@
 {
  "latest": {
-  "version": "1.10.1",
-  "date": "2026-12-29",
+  "version": "1.11.0",
+  "date": "2026-12-30",
   "url": "https://github.com/Lejiww/Triforge/releases/latest",
-  "notes": "Your ROM is accepted whatever the language of your system, and the game can be played in simplified Chinese."
+  "notes": "Patches made by fans now work: play the game in your language, or with a new look. A mirrored world, a new game with what you won, and many new options."
  },
  "items": [
+  {
+   "date": "2026-12-30",
+   "kind": "Release",
+   "title": "Triforge 1.11.0",
+   "link": "https://github.com/Lejiww/Triforge/wiki/Patches",
+   "lead": "Fan patches now work in Triforge: play the game in your language, or with a new look. Also a mirrored world, a new game with what you won, and many new options.",
+   "new": [
+    "Patches made by fans (.ips, .ups, .bps): add them on a profile's page, several at once if you like, each with its switch. Your ROM is never changed.",
+    "Patches are great for translations and new looks. A big hack with new items, menus or rules may look wrong or not work: Triforge cannot run a patch's own program. Everything is in the guide: the button \"Read more\", under this news.",
+    "A mirrored world: the Light World, the Dark World and the dungeons, each as you like (options of the game file). The maps turn around too.",
+    "New game with what you won: start again, or go on with another mod, with your items, hearts and achievements.",
+    "HUD layout: hearts on the left, or counters at the bottom.",
+    "Link's clothes: choose the colors of his tunic, cap, sleeves and gloves, by Beardmo.",
+    "Heart color: choose the color inside Link's hearts, with a preview, and the game's own back in one press.",
+    "Two new effects: Soft glow, and Shining ice.",
+    "More options, all off at first: Wide sword cut, Keep the better item, Blue Mail first, Flute to Spectacle Rock, Names of the later games, and the mirror to the Dark World after Agahnim.",
+    "On a phone, change, hide or add the buttons on the screen: Options, Touch, \"Move, change, add buttons\".",
+    "On a TV, send your ROM, a patch or a mod from your phone or your computer, by your own Wi-Fi.",
+    "A first version for Linux on ARM processors, on trial: if you have such a computer or handheld, tell us how it goes.",
+    "Parallel Remodel, the easier Parallel Worlds, by PuzzleDude (added by Crono).",
+    "GD Editor (pre-alpha demo), by SageAzakaela: four new brushes (Erase plants, Reset ground, Blend, Shuffle), better generated worlds whose settings are kept in the project, and the Uncle and the Priest painted each on their own.",
+    "For mod makers (API 14.41): what items do, puzzles, switches, single doors, enemy traits, companions that swim, rooms that show what other mods put in them, by Beardmo; the light of the windows."
+   ],
+   "better": [
+    "A replay opens with the mods it was made with, for that replay alone, by Beardmo.",
+    "Far less memory used by the world map, by the speed test and on small devices.",
+    "On a TV: the remote does everything in the menus, no touch buttons cover the picture, and Triforge is among the TV's apps.",
+    "On Android: the Fast graphics take the game's own map, and the game's log can be saved from the launcher's settings.",
+    "On a phone, the cards of My mods fit the screen. The list of a game's mods scrolls when it is long.",
+    "The magic cape and the cane of Byrna work on X, L and R as on Y.",
+    "The sound of an achievement is a little lower.",
+    "Spanish by Gabriel160805 and Latin American Spanish by ItsH3x go further."
+   ],
+   "fixed": [
+    "The ending's scenes are in time with their song.",
+    "A bug report is always saved, its text at least, even when something goes wrong while it is made.",
+    "Parallel Worlds: the door that shuts behind you in the church's back room opens on the right side.",
+    "The HD light is right from the first moment after stairs, a fall or a warp tile.",
+    "A picture imported for an enemy, for Link or for a companion gets the rain and the darkness like the rest of the game.",
+    "What is just behind Link's feet is no longer drawn over him, like the worms of Living World.",
+    "Open World: no more black corners around trees and bushes after some fades between two areas, by Crono.",
+    "A game file named, then played after Triforge was closed, is a new game for the mods too.",
+    "B leaves the world map and a dungeon's map too.",
+    "On a phone, a tap right after a list was thrown to its end counts at once.",
+    "For those who build it: the Android app is made from its sources again."
+   ],
+   "thanks": "A big thank you to Beardmo and BeardBot, Crono, SageAzakaela, Krystovirus, ItsH3x and Gabriel160805 for their work, to MarcosG171 and projetormuitobono01-boop for the idea of the patches, and to James Lovelace and HIGHFLIII for their trials on TVs. Thanks also to acerosteel, Agnaro, alterworlds, ArkavaKio, beefchief7, BeniBenj45, codebibi, hugueto, Jared, Kionea, NeoSephiroth, OR3X, queen_avana, Rahzadan, sagedw, Steve.ScreaminGuitar24 and Xalrons99 for their ideas and reports.",
+   "text": "Fan patches now work in Triforge: play the game in your language, or with a new look. Also a mirrored world, a new game with what you won, and many new options. Patches made by fans (.ips, .ups, .bps): add them on a profile's page, several at once if you like, each with its switch. Your ROM is never changed. Patches are great for translations and new looks. A big hack with new items, menus or rules may look wrong or not work: Triforge cannot run a patch's own program. Everything is in the guide: the button \"Read more\", under this news. A mirrored world: the Light World, the Dark World and the dungeons, each as you like (options of the game file). The maps turn around too. New game with what you won: start again, or go on with another mod, with your items, hearts and achievements. HUD layout: hearts on the left, or counters at the bottom. Link's clothes: choose the colors of his tunic, cap, sleeves and gloves, by Beardmo. Heart color: choose the color inside Link's hearts, with a preview, and the game's own back in one press. Two new effects: Soft glow, and Shining ice. More options, all off at first: Wide sword cut, Keep the better item, Blue Mail first, Flute to Spectacle Rock, Names of the later games, and the mirror to the Dark World after Agahnim. On a phone, change, hide or add the buttons on the screen: Options, Touch, \"Move, change, add buttons\". On a TV, send your ROM, a patch or a mod from your phone or your computer, by your own Wi-Fi. A first version for Linux on ARM processors, on trial: if you have such a computer or handheld, tell us how it goes. Parallel Remodel, the easier Parallel Worlds, by PuzzleDude (added by Crono). GD Editor (pre-alpha demo), by SageAzakaela: four new brushes (Erase plants, Reset ground, Blend, Shuffle), better generated worlds whose settings are kept in the project, and the Uncle and the Priest painted each on their own. For mod makers (API 14.41): what items do, puzzles, switches, single doors, enemy traits, companions that swim, rooms that show what other mods put in them, by Beardmo; the light of the windows. A replay opens with the mods it was made with, for that replay alone, by Beardmo. Far less memory used by the world map, by the speed test and on small devices. On a TV: the remote does everything in the menus, no touch buttons cover the picture, and Triforge is among the TV's apps. On Android: the Fast graphics take the game's own map, and the game's log can be saved from the launcher's settings. On a phone, the cards of My mods fit the screen. The list of a game's mods scrolls when it is long. The magic cape and the cane of Byrna work on X, L and R as on Y. The sound of an achievement is a little lower. Spanish by Gabriel160805 and Latin American Spanish by ItsH3x go further. The ending's scenes are in time with their song. A bug report is always saved, its text at least, even when something goes wrong while it is made. Parallel Worlds: the door that shuts behind you in the church's back room opens on the right side. The HD light is right from the first moment after stairs, a fall or a warp tile. A picture imported for an enemy, for Link or for a companion gets the rain and the darkness like the rest of the game. What is just behind Link's feet is no longer drawn over him, like the worms of Living World. Open World: no more black corners around trees and bushes after some fades between two areas, by Crono. A game file named, then played after Triforge was closed, is a new game for the mods too. B leaves the world map and a dungeon's map too. On a phone, a tap right after a list was thrown to its end counts at once. For those who build it: the Android app is made from its sources again. A big thank you to Beardmo and BeardBot, Crono, SageAzakaela, Krystovirus, ItsH3x and Gabriel160805 for their work, to MarcosG171 and projetormuitobono01-boop for the idea of the patches, and to James Lovelace and HIGHFLIII for their trials on TVs. Thanks also to acerosteel, Agnaro, alterworlds, ArkavaKio, beefchief7, BeniBenj45, codebibi, hugueto, Jared, Kionea, NeoSephiroth, OR3X, queen_avana, Rahzadan, sagedw, Steve.ScreaminGuitar24 and Xalrons99 for their ideas and reports."
+  },
   {
    "date": "2026-12-29",
    "kind": "Release",
@@ -109,10 +158,10 @@
    ],
    "fixed": [
     "Randomizer, with shuffled bosses: Arrghus no longer swims off the screen when he stays in his own room.",
-  "Randomizer, with shuffled bosses: Trinexx and Kholdstare have their real shells in every dungeon, and Trinexx's no longer comes back over the chests of Ganon's Tower. The mod itself needs no update.",
+    "Randomizer, with shuffled bosses: Trinexx and Kholdstare have their real shells in every dungeon, and Trinexx's no longer comes back over the chests of Ganon's Tower. The mod itself needs no update.",
     "Open world, by Ficus117: the right scenery stays around Link when he dies, falls into a hole or leaves the game outdoors.",
     "HD lights: the pots no longer shine like torches for a moment when Link falls, or takes the stairs, into their room, as in the Tower of Hera.",
-  "Launcher: its window always fits your screen, even a small one."
+    "Launcher: its window always fits your screen, even a small one."
    ],
    "thanks": "A big thank you to Ficus117 and Krystovirus, who made a good part of this version, and to codebibi, cerebralhawks4544, EmuRunner8356, Foxegory5 and Jared for their reports and ideas!"
   },
