@@ -1,11 +1,40 @@
 {
  "latest": {
-  "version": "1.11.0",
+  "version": "1.12.0",
   "date": "2026-12-30",
   "url": "https://github.com/Lejiww/Triforge/releases/latest",
-  "notes": "Patches made by fans now work: play the game in your language, or with a new look. A mirrored world, a new game with what you won, and many new options."
+  "notes": "The game's Start menu on your second screen, a world map that shows what you changed, Russian complete, and corrections for Parallel Worlds."
  },
  "items": [
+  {
+   "date": "2026-12-30",
+   "kind": "Release",
+   "title": "Triforge 1.12.0",
+   "link": "https://github.com/Lejiww/Triforge/releases/latest",
+   "lead": "The game's Start menu on your second screen, a world map that shows what you changed, Russian complete, and corrections for Parallel Worlds.",
+   "new": [
+    "On a console with two screens, or a phone held upright, the third page of the lower screen is now the game's own Start menu: touch an item to put it on Y, by Krystovirus. It can still show the achievements or a menu of your mods.",
+    "Parallel Worlds and Parallel Remodel: in a room, hold X and L, or X and R, to hide one of its two layers and see what is under it.",
+    "A Flatpak for Linux on ARM processors, for handhelds such as the Retroid Pocket 6 with ArmadaOS. It is on trial."
+   ],
+   "better": [
+    "The picture asks less work of the processor, and the Real world map is made with far less memory, by Beardmo.",
+    "The Real world and Parchment maps show what has changed for good in your game: the holes of the Pyramid, a palace you opened, a cave you bombed.",
+    "Shining ice: the teal ice of the Ice Palace shines too.",
+    "Russian is complete, by Krystovirus. Simplified Chinese goes further, with the names of the places on the map, by libuqian.",
+    "The guide says that Triforge plays on a Toshiba Fire TV."
+   ],
+   "fixed": [
+    "Parallel Worlds and Parallel Remodel: Link is no longer stuck in the cave of the Secret Meadow, and its entrance looks as it should.",
+    "Parallel Worlds and Parallel Remodel: no more orange bricks on the ground after a room with a moving wall. A game that already has them is cleaned by itself.",
+    "Parallel Worlds and Parallel Remodel: in a dungeon, the Book of Mudora and the Magic Mirror take Link back to its entrance, as they should.",
+    "With a filter (Scale3x, xBRZ...) and the HD lights, no more bright dots around the counters, the texts and the item menu.",
+    "A bug report made with the Fast, Balanced or Beautiful graphics holds your options again.",
+    "On Linux, when a library is missing, the launcher says which one instead of closing without a word."
+   ],
+   "thanks": "Thank you to Krystovirus, libuqian and Beardmo for their work, to BeardBot who found seven of these causes, and to alterworlds, codebibi, lexicon, NeoSephiroth, queen_avana, Vaskie and Xalrons99 for their reports and ideas.",
+   "text": "The game's Start menu on your second screen, a world map that shows what you changed, Russian complete, and corrections for Parallel Worlds. On a console with two screens, or a phone held upright, the third page of the lower screen is now the game's own Start menu: touch an item to put it on Y, by Krystovirus. It can still show the achievements or a menu of your mods. Parallel Worlds and Parallel Remodel: in a room, hold X and L, or X and R, to hide one of its two layers and see what is under it. A Flatpak for Linux on ARM processors, for handhelds such as the Retroid Pocket 6 with ArmadaOS. It is on trial. The picture asks less work of the processor, and the Real world map is made with far less memory, by Beardmo. The Real world and Parchment maps show what has changed for good in your game: the holes of the Pyramid, a palace you opened, a cave you bombed. Shining ice: the teal ice of the Ice Palace shines too. Russian is complete, by Krystovirus. Simplified Chinese goes further, with the names of the places on the map, by libuqian. The guide says that Triforge plays on a Toshiba Fire TV. Parallel Worlds and Parallel Remodel: Link is no longer stuck in the cave of the Secret Meadow, and its entrance looks as it should. Parallel Worlds and Parallel Remodel: no more orange bricks on the ground after a room with a moving wall. A game that already has them is cleaned by itself. Parallel Worlds and Parallel Remodel: in a dungeon, the Book of Mudora and the Magic Mirror take Link back to its entrance, as they should. With a filter (Scale3x, xBRZ...) and the HD lights, no more bright dots around the counters, the texts and the item menu. A bug report made with the Fast, Balanced or Beautiful graphics holds your options again. On Linux, when a library is missing, the launcher says which one instead of closing without a word. Thank you to Krystovirus, libuqian and Beardmo for their work, to BeardBot who found seven of these causes, and to alterworlds, codebibi, lexicon, NeoSephiroth, queen_avana, Vaskie and Xalrons99 for their reports and ideas."
+  },
   {
    "date": "2026-12-30",
    "kind": "Release",
