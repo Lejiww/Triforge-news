@@ -1,11 +1,28 @@
 {
  "latest": {
-  "version": "1.12.0",
+  "version": "1.12.1",
   "date": "2026-12-30",
   "url": "https://github.com/Lejiww/Triforge/releases/latest",
-  "notes": "The game's Start menu on your second screen, a world map that shows what you changed, Russian complete, and corrections for Parallel Worlds."
+  "notes": "Three corrections: the blacksmith of Parallel Worlds, its item menu with the mod Dynamic Controller Prompts, and controllers in the launcher on Linux."
  },
  "items": [
+  {
+   "date": "2026-12-30",
+   "kind": "Release",
+   "title": "Triforge 1.12.1",
+   "link": "https://github.com/Lejiww/Triforge/releases/latest",
+   "lead": "Three corrections: the blacksmith of Parallel Worlds, its item menu with the mod Dynamic Controller Prompts, and controllers in the launcher on Linux.",
+   "better": [
+    "The guide says how Triforge runs on a Linux ARM handheld and on several TVs, from what two players tried."
+   ],
+   "fixed": [
+    "Parallel Worlds and Parallel Remodel: the blacksmith's partner comes home, so the two smiths can temper the sword, by Crono. If you already beat the boss of Farore's Isle, go into its room once more, then visit the smith.",
+    "Parallel Worlds and Parallel Remodel, with the mod Dynamic Controller Prompts: the item menu's frame and the digits of the rupees stay whole. The mod's button icons start switched off in these two games, and its buttons in the dialogues stay.",
+    "On Linux, the launcher knows every controller that the game knows. On some handhelds, such as the Retroid Pocket 6 with ArmadaOS, no button did anything there."
+   ],
+   "thanks": "Thank you to Crono for the blacksmith, to queen_avana, lexicon and Meme-Soon for their reports, and to James Lovelace for trying the TVs.",
+   "text": "Three corrections: the blacksmith of Parallel Worlds, its item menu with the mod Dynamic Controller Prompts, and controllers in the launcher on Linux. Parallel Worlds and Parallel Remodel: the blacksmith's partner comes home, so the two smiths can temper the sword, by Crono. If you already beat the boss of Farore's Isle, go into its room once more, then visit the smith. Parallel Worlds and Parallel Remodel, with the mod Dynamic Controller Prompts: the item menu's frame and the digits of the rupees stay whole. The mod's button icons start switched off in these two games, and its buttons in the dialogues stay. On Linux, the launcher knows every controller that the game knows. On some handhelds, such as the Retroid Pocket 6 with ArmadaOS, no button did anything there. The guide says how Triforge runs on a Linux ARM handheld and on several TVs, from what two players tried. Thank you to Crono for the blacksmith, to queen_avana, lexicon and Meme-Soon for their reports, and to James Lovelace for trying the TVs."
+  },
   {
    "date": "2026-12-30",
    "kind": "Release",
