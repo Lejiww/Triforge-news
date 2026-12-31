@@ -1,11 +1,48 @@
 {
  "latest": {
-  "version": "1.12.1",
-  "date": "2026-12-30",
+  "version": "1.13.0",
+  "date": "2026-12-31",
   "url": "https://github.com/Lejiww/Triforge/releases/latest",
-  "notes": "Three corrections: the blacksmith of Parallel Worlds, its item menu with the mod Dynamic Controller Prompts, and controllers in the launcher on Linux."
+  "notes": "Play together (beta): two to four players, on one screen or each on their own device of the same network. And many corrections."
  },
  "items": [
+  {
+   "date": "2026-12-31",
+   "kind": "Release",
+   "title": "Triforge 1.13.0",
+   "link": "https://github.com/Lejiww/Triforge/releases/latest",
+   "lead": "Two to four players in the same Hyrule! On one screen, or each on their own computer, handheld or phone, on the same network. This is a first version, still in beta, while the online multiplayer is being made.",
+   "new": [
+    "Play together: 2 to 4 Links in your game file. Open the pause menu, then Players: everyone presses a button on their controller, and it starts. The keyboard plays too, whole or cut in two.",
+    "The multiplayer is a beta: it is tried and playable, but some things can still go wrong, above all with mods. If you see something odd, tell us on Discord or GitHub, that is how it gets better. The launcher keeps a copy of your saves before each game.",
+    "On one screen, as you like it: a view for each player, who walks where they want, or one picture for all, which stands back when you walk apart.",
+    "Each on their own device: one opens the game, the others join it with one press. Windows, Linux, macOS, Steam Deck and Android play together. Everyone needs the same version of Triforge, the same game and the same mods. No file goes from one to the other.",
+    "Items, rupees and keys are for everybody. Hearts, magic and the item in hand are your own. No heart left? Five seconds on the ground, and you are back beside a friend. You can hurt each other only if you turn it on.",
+    "When each plays on their own device, talk with small pictures, ready phrases or a few words, in a bubble over your Link: T on the keyboard, or both triggers.",
+    "Every map shows every player, in their color. The network is lost? The others play on, and you are back in by yourself when it returns.",
+    "A button of its own for the fourth item, so that X opens the map again: Options, Controls, Change buttons, Fourth item.",
+    "Two screens: Options, Video, Swap the screens puts the game on the second one, and the items and the map on the first.",
+    "Android: your saves can be in a folder that other apps see, for SyncThing for example. In the launcher: Settings, Your profiles' folder.",
+    "Launcher, My mods: Update all updates every mod in every profile, by Beardmo.",
+    "GD Editor (still a pre-alpha demo): put your own maps side by side, and Link walks from one to the other.",
+    "GD Editor, by SageAzakaela: start your game from its map, try an event before you keep it, draw the way a character walks, make enemies' attacks and use them again, cut a picture into animations, change what items do, and read a guide inside the editor.",
+    "For mod makers (API 14.42): every player and their buttons, enemies' attacks, the lower screen, and all that a game of your own needs."
+   ],
+   "better": [
+    "With the option Bug fixes, three bugs of the ORIGINAL game are corrected: the red and blue blocks that hold Link when they come up under him, the stairs of the Swamp Palace that put him too high after the drained pool, and, by Crono, more than five Pirogusu at once in the Swamp Palace. The option is in Options, Game File. Without it, the game stays as it was in 1991.",
+    "Android 17 closes the home network to many apps: Triforge keeps it, for a file sent to a TV and for playing together."
+   ],
+   "fixed": [
+    "With Items on L and R, the item menu no longer stops the game when you press Up while you hold a button with nothing on it. An item you gave away and left on one of these buttons no longer makes an error.",
+    "Bosses moved by the Randomizer, by Crono: Bombos breaks Kholdstare's shell again, Arrghus keeps his doors shut until he is beaten, and no more stray bits on the counters after a boss.",
+    "Open Dungeons: Link is no longer stuck on the stairs of the Swamp Palace after the drained pool.",
+    "Parallel Worlds and Parallel Remodel: X held with L or R, in a room, no longer changes your item too.",
+    "A bug report you watch again: when a mod does not play the same twice, the replay no longer goes on with a game that never took place. It says until when it differs, then it is right again.",
+    "With a mod that gives more than 20 hearts, all of them are shown when the hearts are at the left."
+   ],
+   "thanks": "Thank you to Crono, Beardmo and SageAzakaela for their work, to BeardBot who found many of these causes, to Krystovirus for what a mod needs to be a game of its own, and to alterworlds, azzco, goludanx, iKadmium, isometrick, Kionea, LetItGlow, lexicon, MarcosG171 and pokecraft38 for their reports and requests.",
+   "text": "Two to four players in the same Hyrule! On one screen, or each on their own computer, handheld or phone, on the same network. This is a first version, still in beta, while the online multiplayer is being made. Play together: 2 to 4 Links in your game file. Open the pause menu, then Players: everyone presses a button on their controller, and it starts. The keyboard plays too, whole or cut in two. The multiplayer is a beta: it is tried and playable, but some things can still go wrong, above all with mods. If you see something odd, tell us on Discord or GitHub, that is how it gets better. The launcher keeps a copy of your saves before each game. On one screen, as you like it: a view for each player, who walks where they want, or one picture for all, which stands back when you walk apart. Each on their own device: one opens the game, the others join it with one press. Windows, Linux, macOS, Steam Deck and Android play together. Everyone needs the same version of Triforge, the same game and the same mods. No file goes from one to the other. Items, rupees and keys are for everybody. Hearts, magic and the item in hand are your own. No heart left? Five seconds on the ground, and you are back beside a friend. You can hurt each other only if you turn it on. When each plays on their own device, talk with small pictures, ready phrases or a few words, in a bubble over your Link: T on the keyboard, or both triggers. Every map shows every player, in their color. The network is lost? The others play on, and you are back in by yourself when it returns. A button of its own for the fourth item, so that X opens the map again: Options, Controls, Change buttons, Fourth item. Two screens: Options, Video, Swap the screens puts the game on the second one, and the items and the map on the first. Android: your saves can be in a folder that other apps see, for SyncThing for example. In the launcher: Settings, Your profiles' folder. Launcher, My mods: Update all updates every mod in every profile, by Beardmo. GD Editor (still a pre-alpha demo): put your own maps side by side, and Link walks from one to the other. GD Editor, by SageAzakaela: start your game from its map, try an event before you keep it, draw the way a character walks, make enemies' attacks and use them again, cut a picture into animations, change what items do, and read a guide inside the editor. For mod makers (API 14.42): every player and their buttons, enemies' attacks, the lower screen, and all that a game of your own needs. With the option Bug fixes, three bugs of the ORIGINAL game are corrected: the red and blue blocks that hold Link when they come up under him, the stairs of the Swamp Palace that put him too high after the drained pool, and, by Crono, more than five Pirogusu at once in the Swamp Palace. The option is in Options, Game File. Without it, the game stays as it was in 1991. Android 17 closes the home network to many apps: Triforge keeps it, for a file sent to a TV and for playing together. With Items on L and R, the item menu no longer stops the game when you press Up while you hold a button with nothing on it. An item you gave away and left on one of these buttons no longer makes an error. Bosses moved by the Randomizer, by Crono: Bombos breaks Kholdstare's shell again, Arrghus keeps his doors shut until he is beaten, and no more stray bits on the counters after a boss. Open Dungeons: Link is no longer stuck on the stairs of the Swamp Palace after the drained pool. Parallel Worlds and Parallel Remodel: X held with L or R, in a room, no longer changes your item too. A bug report you watch again: when a mod does not play the same twice, the replay no longer goes on with a game that never took place. It says until when it differs, then it is right again. With a mod that gives more than 20 hearts, all of them are shown when the hearts are at the left. Thank you to Crono, Beardmo and SageAzakaela for their work, to BeardBot who found many of these causes, to Krystovirus for what a mod needs to be a game of its own, and to alterworlds, azzco, goludanx, iKadmium, isometrick, Kionea, LetItGlow, lexicon, MarcosG171 and pokecraft38 for their reports and requests."
+  },
   {
    "date": "2026-12-30",
    "kind": "Release",
