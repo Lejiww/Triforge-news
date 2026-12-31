@@ -1,11 +1,27 @@
 {
  "latest": {
-  "version": "1.13.0",
+  "version": "1.13.1",
   "date": "2026-12-31",
   "url": "https://github.com/Lejiww/Triforge/releases/latest",
-  "notes": "Play together (beta): two to four players, on one screen or each on their own device of the same network. And many corrections."
+  "notes": "An urgent correction: without a mod, players 2 to 4 are seen again."
  },
  "items": [
+  {
+   "date": "2026-12-31",
+   "kind": "Release",
+   "title": "Triforge 1.13.1",
+   "link": "https://github.com/Lejiww/Triforge/releases/latest",
+   "lead": "Several players without a mod: everyone is seen again. An urgent correction of 1.13.0.",
+   "better": [
+    "On the network, everyone needs the same version of Triforge: update every device to 1.13.1 before you play together."
+   ],
+   "fixed": [
+    "Playing together without a mod: players 2 to 4 are seen again. In 1.13.0, their Links were invisible as soon as no mod was on, on one screen as on the network, and so were their heads on the maps. With a mod on, everything was there.",
+    "Without a mod, the option Hold L or R to choose shows its line of items again, and Show the items on L and R shows its boxes under the one of Y, with one player too."
+   ],
+   "thanks": "Thank you to Beardmo and BeardBot, who found it and its cause within the hour.",
+   "text": "Several players without a mod: everyone is seen again. An urgent correction of 1.13.0. Playing together without a mod: players 2 to 4 are seen again. In 1.13.0, their Links were invisible as soon as no mod was on, on one screen as on the network, and so were their heads on the maps. With a mod on, everything was there. Without a mod, the option Hold L or R to choose shows its line of items again, and Show the items on L and R shows its boxes under the one of Y, with one player too. On the network, everyone needs the same version of Triforge: update every device to 1.13.1 before you play together. Thank you to Beardmo and BeardBot, who found it and its cause within the hour."
+  },
   {
    "date": "2026-12-31",
    "kind": "Release",
