@@ -1,11 +1,39 @@
 {
  "latest": {
-  "version": "1.13.1",
+  "version": "1.13.2",
   "date": "2026-12-31",
   "url": "https://github.com/Lejiww/Triforge/releases/latest",
-  "notes": "An urgent correction: without a mod, players 2 to 4 are seen again."
+  "notes": "On several devices: no more frozen picture for the one who joins, and each of you goes wherever you like."
  },
  "items": [
+  {
+   "date": "2026-12-31",
+   "kind": "Release",
+   "title": "Triforge 1.13.2",
+   "link": "https://github.com/Lejiww/Triforge/releases/latest",
+   "lead": "Playing together on several devices: the picture of the one who joins no longer stays frozen, and now each of you goes wherever you like!",
+   "new": [
+    "Playing together on several devices, by Beardmo: nobody is taken along through the doors any more. One explores a dungeon while another walks in the Dark World, and you are together again as soon as you come to the same place. What one finds is there for all, wherever you are: items, rupees, keys, chests, the story.",
+    "Go to a player: in the pause menu, Players takes you beside a friend, wherever they are.",
+    "Everyone on the map: in Players, or with A on the game's own map. A page for your dungeon, one for the Light World, one for the Dark World, with everybody's head, their hearts and where they are. Choose a player, and A takes you there.",
+    "Touch screens, by Beardmo: two fingers on every map. Pinch to go nearer or further, sweep up or down to change the floor of a dungeon.",
+    "GD Editor (still a pre-alpha demo), by SageAzakaela: your items can show sparks and trails, play their own animation and call an ally, and Try whole item tries all of it before you keep it.",
+    "GD Editor, by rages4calm: its MCP server, for programs that speak MCP, can now make a whole world, from the maps to the people who live there, and try it in the game.",
+    "For mod makers (API 14.44): the players who are elsewhere, going to a player, two fingers on a map, the size of a companion."
+   ],
+   "better": [
+    "On the network, everyone needs the same version of Triforge: update every device to 1.13.2 before you play together.",
+    "The Simplified Chinese translation, by libuqian, and the Russian one, by Krystovirus, have all of 1.13's texts."
+   ],
+   "fixed": [
+    "Playing together on several devices: whoever joined a game could see a picture that never moved, while their Link walked on the other's screen. It happened when the player who has the game was still in their menu as the other one came in. Both screens now show the same game, with or without mods.",
+    "On a phone held sideways, the pages Who's playing? and Join a game are easy to read again: the players' names were drawn over the title, and the Back button over the last line.",
+    "GD Editor, by SageAzakaela: a map opened again after its preview can be edited, it had lost its tiles.",
+    "Games made with the GD Editor, by rages4calm: people with their own drawings stand in front of Link or behind him, and walk with their own pictures; after a door, the view stays inside a small map."
+   ],
+   "thanks": "Thank you to Beardmo, SageAzakaela, rages4calm, libuqian and Krystovirus, and to everyone who tries the multiplayer and tells what goes wrong. Happy New Year!",
+   "text": "Playing together on several devices: the picture of the one who joins no longer stays frozen, and now each of you goes wherever you like! Playing together on several devices, by Beardmo: nobody is taken along through the doors any more. One explores a dungeon while another walks in the Dark World, and you are together again as soon as you come to the same place. What one finds is there for all, wherever you are: items, rupees, keys, chests, the story. Go to a player: in the pause menu, Players takes you beside a friend, wherever they are. Everyone on the map: in Players, or with A on the game's own map. A page for your dungeon, one for the Light World, one for the Dark World, with everybody's head, their hearts and where they are. Choose a player, and A takes you there. Touch screens, by Beardmo: two fingers on every map. Pinch to go nearer or further, sweep up or down to change the floor of a dungeon. GD Editor (still a pre-alpha demo), by SageAzakaela: your items can show sparks and trails, play their own animation and call an ally, and Try whole item tries all of it before you keep it. GD Editor, by rages4calm: its MCP server, for programs that speak MCP, can now make a whole world, from the maps to the people who live there, and try it in the game. For mod makers (API 14.44): the players who are elsewhere, going to a player, two fingers on a map, the size of a companion. On the network, everyone needs the same version of Triforge: update every device to 1.13.2 before you play together. The Simplified Chinese translation, by libuqian, and the Russian one, by Krystovirus, have all of 1.13's texts. Playing together on several devices: whoever joined a game could see a picture that never moved, while their Link walked on the other's screen. It happened when the player who has the game was still in their menu as the other one came in. Both screens now show the same game, with or without mods. On a phone held sideways, the pages Who's playing? and Join a game are easy to read again: the players' names were drawn over the title, and the Back button over the last line. GD Editor, by SageAzakaela: a map opened again after its preview can be edited, it had lost its tiles. Games made with the GD Editor, by rages4calm: people with their own drawings stand in front of Link or behind him, and walk with their own pictures; after a door, the view stays inside a small map. Thank you to Beardmo, SageAzakaela, rages4calm, libuqian and Krystovirus, and to everyone who tries the multiplayer and tells what goes wrong. Happy New Year!"
+  },
   {
    "date": "2026-12-31",
    "kind": "Release",
