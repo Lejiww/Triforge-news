@@ -1,11 +1,63 @@
 {
  "latest": {
-  "version": "1.13.2",
-  "date": "2026-12-31",
+  "version": "1.14.0",
+  "date": "2027-01-01",
   "url": "https://github.com/Lejiww/Triforge/releases/latest",
-  "notes": "On several devices: no more frozen picture for the one who joins, and each of you goes wherever you like."
+  "notes": "Three new looks to choose from, RetroAchievements, and a picture free of its hearts and counters when you want it."
  },
  "items": [
+  {
+   "date": "2027-01-01",
+   "kind": "Release",
+   "title": "Triforge 1.14.0",
+   "link": "https://github.com/Lejiww/Triforge/releases/latest",
+   "lead": "Happy New Year! Three new looks to choose from, your RetroAchievements, and a picture free of its hearts and counters when you want it.",
+   "new": [
+    "A new look for the launcher and the menus of the game, by Beardmo: Night sky, Dark World or Forest. Triforge asks you once as it starts; nothing changes if you keep Classic, the look you know. Later: Look in the launcher's settings, Video in the game's options.",
+    "With the new looks: a living scene on the launcher's home page, backgrounds that move or stand still, and three kinds of letters for the menus.",
+    "RetroAchievements: in your profile's Achievements page, play for those of retroachievements.org instead of Triforge's. You log in once for the whole launcher, then the list, the pictures, the cards, the challenges and the counters are there, on a phone too. For the American version of the game, in casual mode.",
+    "The hearts and the counters can leave the picture: Show the HUD, in the options, Video. Always, for a few seconds when something changes, or for a few seconds after you close the item menu.",
+    "GD Editor (still a pre-alpha demo), by Beardmo: it wears the looks of the launcher too, and View, Look gives it another one.",
+    "GD Editor, by SageAzakaela: everything at hand around the map. The tools change with what you do, the tiles are in a drawer under the map that you pull as high as you like, and a right click says all that can be done there.",
+    "GD Editor, by SageAzakaela: enemies, people and traps are chosen from their pictures, and placed once unless Repeat is on. Dragging with the right button takes the tiles under the mouse as your brush, and Tab leaves only the map on the screen.",
+    "GD Editor, by SageAzakaela: a scratch page where you compose your own stamps, kept with your game, and brushes that shuffle them.",
+    "GD Editor, by SageAzakaela: cliffs, paths, shores and hills that join better, hills raised or lowered level by level, buildings, walls and bridges that you stretch to the size you want, and a choice between the game's own tiles and more.",
+    "GD Editor, by SageAzakaela: the maps around yours are shown whole and painted in place, tiles are stamped straight on the World Overview, and the Dungeon Overview shows every floor and leads to its doors outside.",
+    "GD Editor, by SageAzakaela: dungeons made for you have rooms of many shapes, with enemies that go together, pits, spikes and moving traps.",
+    "GD Editor, by SageAzakaela: enemies bite, claw, circle you, hide behind a shield, and their shots turn, come back or zigzag, with pictures drawn for each attack. They walk with their own pictures, the way they go.",
+    "GD Editor, by SageAzakaela: what you copy can be pasted in another window of the editor, and an event can change a part of the map for good.",
+    "For mod makers (API 14.45), by Beardmo: lift a bush, a rock, a sign or a pot from anywhere, throw it or give it to Link, push a gravestone aside, open the Pyramid's crack with a tool.",
+    "For mod makers: an event before Link's health changes, players who are out and watch the others, the end of a dungeon played in a scene, the mods and the game data a game was played with, a story that begins again elsewhere, a track that follows another, a page that says what each choice does."
+   ],
+   "better": [
+    "The HD world maps, Real world and Parchment, are whole with Open world off too, by Beardmo: no more woods and cliffs cut in a straight line, no black band behind the Pyramid, no holes in the sky of Parallel Worlds.",
+    "The text box of a bug report, of a message or of a name has a real cursor: move it with the arrows, the mouse, a finger or a controller, and correct a letter in the middle.",
+    "On a TV with its remote alone: OK takes the letters where a name is written, the texts name the remote's keys, and the game says once that a controller is needed to play.",
+    "Playing together on several devices asks less of a slow processor.",
+    "The launcher's page that sends a file to a TV or a phone shows its Wi-Fi address even with a VPN, and it also saves the game's log on your computer.",
+    "The speed test can be started during the intro, and it stops at the first error.",
+    "A recording you watch: its buttons go to the top of the picture when Link is at the bottom.",
+    "The options' preview shows the top of the picture when you choose where the hearts and the counters go.",
+    "GD Editor: the picture of your tileset is kept as you import it. Lost all the same, the editor tells you, and Re-import brings it back with its types and its maps.",
+    "An achievement that a mod gives you by moving the story on no longer counts as won.",
+    "The file for Linux on an ARM processor has a clearer name, so that nobody takes it for a PC's."
+   ],
+   "fixed": [
+    "With Open world, pieces of the cliff south of the witch's hut stood upright where the cliff runs slantwise, and one further west. Seen by queen_avana, found by Beardmo.",
+    "With several players, the weapons and the moves of a mod were shared: one blow came from every Link. Each player has their own now.",
+    "With a mod that repaints a weapon, an item out of a chest could be invisible or another one, and Zelda green.",
+    "On the file select, the play time was written over the line a mod adds under a file's name.",
+    "Soft shadows no longer draw a shadow under what gives light: fireballs, fire bars, antifairies, sparks. By Beardmo.",
+    "For mods, by Beardmo: a mod's bomb opens the hidden caves outdoors, tools leave the torches of a room's other floor alone, the digging game gives its prizes, and a switch stays down while one of several Somaria blocks is on it.",
+    "For mods: the item that was used is the right one in the events, and Triforge's version is the one they are given.",
+    "GD Editor: the menus of the right click were cut on both sides.",
+    "GD Editor: a page of the database no longer jumps back to its top when you click something on it. Seen by lynkern, found by Beardmo.",
+    "GD Editor: what is moved or deleted on the upper layer can be undone.",
+    "On a TV or a phone, the old screen of the installer no longer comes back at the next update."
+   ],
+   "thanks": "Thank you to Beardmo and SageAzakaela for all this work, and to ALttN, HIGHFLIII, lynkern, pokecraft38, queen_avana, cobaltlotus1, bubblemage, rogue2009 and Outsider Alien for what they saw or asked for.",
+   "text": "Happy New Year! Three new looks to choose from, your RetroAchievements, and a picture free of its hearts and counters when you want it. A new look for the launcher and the menus of the game, by Beardmo: Night sky, Dark World or Forest. Triforge asks you once as it starts; nothing changes if you keep Classic, the look you know. Later: Look in the launcher's settings, Video in the game's options. With the new looks: a living scene on the launcher's home page, backgrounds that move or stand still, and three kinds of letters for the menus. RetroAchievements: in your profile's Achievements page, play for those of retroachievements.org instead of Triforge's. You log in once for the whole launcher, then the list, the pictures, the cards, the challenges and the counters are there, on a phone too. For the American version of the game, in casual mode. The hearts and the counters can leave the picture: Show the HUD, in the options, Video. Always, for a few seconds when something changes, or for a few seconds after you close the item menu. GD Editor (still a pre-alpha demo), by Beardmo: it wears the looks of the launcher too, and View, Look gives it another one. GD Editor, by SageAzakaela: everything at hand around the map. The tools change with what you do, the tiles are in a drawer under the map that you pull as high as you like, and a right click says all that can be done there. GD Editor, by SageAzakaela: enemies, people and traps are chosen from their pictures, and placed once unless Repeat is on. Dragging with the right button takes the tiles under the mouse as your brush, and Tab leaves only the map on the screen. GD Editor, by SageAzakaela: a scratch page where you compose your own stamps, kept with your game, and brushes that shuffle them. GD Editor, by SageAzakaela: cliffs, paths, shores and hills that join better, hills raised or lowered level by level, buildings, walls and bridges that you stretch to the size you want, and a choice between the game's own tiles and more. GD Editor, by SageAzakaela: the maps around yours are shown whole and painted in place, tiles are stamped straight on the World Overview, and the Dungeon Overview shows every floor and leads to its doors outside. GD Editor, by SageAzakaela: dungeons made for you have rooms of many shapes, with enemies that go together, pits, spikes and moving traps. GD Editor, by SageAzakaela: enemies bite, claw, circle you, hide behind a shield, and their shots turn, come back or zigzag, with pictures drawn for each attack. They walk with their own pictures, the way they go. GD Editor, by SageAzakaela: what you copy can be pasted in another window of the editor, and an event can change a part of the map for good. For mod makers (API 14.45), by Beardmo: lift a bush, a rock, a sign or a pot from anywhere, throw it or give it to Link, push a gravestone aside, open the Pyramid's crack with a tool. For mod makers: an event before Link's health changes, players who are out and watch the others, the end of a dungeon played in a scene, the mods and the game data a game was played with, a story that begins again elsewhere, a track that follows another, a page that says what each choice does. The HD world maps, Real world and Parchment, are whole with Open world off too, by Beardmo: no more woods and cliffs cut in a straight line, no black band behind the Pyramid, no holes in the sky of Parallel Worlds. The text box of a bug report, of a message or of a name has a real cursor: move it with the arrows, the mouse, a finger or a controller, and correct a letter in the middle. On a TV with its remote alone: OK takes the letters where a name is written, the texts name the remote's keys, and the game says once that a controller is needed to play. Playing together on several devices asks less of a slow processor. The launcher's page that sends a file to a TV or a phone shows its Wi-Fi address even with a VPN, and it also saves the game's log on your computer. The speed test can be started during the intro, and it stops at the first error. A recording you watch: its buttons go to the top of the picture when Link is at the bottom. The options' preview shows the top of the picture when you choose where the hearts and the counters go. GD Editor: the picture of your tileset is kept as you import it. Lost all the same, the editor tells you, and Re-import brings it back with its types and its maps. An achievement that a mod gives you by moving the story on no longer counts as won. The file for Linux on an ARM processor has a clearer name, so that nobody takes it for a PC's. With Open world, pieces of the cliff south of the witch's hut stood upright where the cliff runs slantwise, and one further west. Seen by queen_avana, found by Beardmo. With several players, the weapons and the moves of a mod were shared: one blow came from every Link. Each player has their own now. With a mod that repaints a weapon, an item out of a chest could be invisible or another one, and Zelda green. On the file select, the play time was written over the line a mod adds under a file's name. Soft shadows no longer draw a shadow under what gives light: fireballs, fire bars, antifairies, sparks. By Beardmo. For mods, by Beardmo: a mod's bomb opens the hidden caves outdoors, tools leave the torches of a room's other floor alone, the digging game gives its prizes, and a switch stays down while one of several Somaria blocks is on it. For mods: the item that was used is the right one in the events, and Triforge's version is the one they are given. GD Editor: the menus of the right click were cut on both sides. GD Editor: a page of the database no longer jumps back to its top when you click something on it. Seen by lynkern, found by Beardmo. GD Editor: what is moved or deleted on the upper layer can be undone. On a TV or a phone, the old screen of the installer no longer comes back at the next update. Thank you to Beardmo and SageAzakaela for all this work, and to ALttN, HIGHFLIII, lynkern, pokecraft38, queen_avana, cobaltlotus1, bubblemage, rogue2009 and Outsider Alien for what they saw or asked for."
+  },
   {
    "date": "2026-12-31",
    "kind": "Release",
