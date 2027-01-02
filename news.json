@@ -1,11 +1,30 @@
 {
  "latest": {
-  "version": "1.15.1",
+  "version": "1.15.2",
   "date": "2027-01-02",
   "url": "https://github.com/Lejiww/Triforge/releases/latest",
-  "notes": "Dress Link your way, with your own drawings on his shields, and a lot for the GD Editor."
+  "notes": "Five corrections: a phone and a computer join each other again, the launcher after a game on Linux, wide screens in fullscreen..."
  },
  "items": [
+  {
+   "date": "2027-01-02",
+   "kind": "Release",
+   "title": "Triforge 1.15.2",
+   "link": "https://github.com/Lejiww/Triforge/releases/latest",
+   "lead": "Five corrections: a phone and a computer join each other again, the launcher comes back to life after a game on Linux, and a wide screen no longer stretches the picture.",
+   "better": [
+    "On the network, everyone needs the same version of Triforge: update every device to 1.15.2 before you play together."
+   ],
+   "fixed": [
+    "Playing together on several devices: a phone and a computer that have the same game join each other again. Since 1.14.0, one refused the other with Your game's data is not the same. The computer's launcher makes a small picture for its home page, a phone makes none, and that picture was compared too.",
+    "Playing together, with a patch (a translation, for example) on one device only: the message now says which patch, and on which device to turn it on or off. The same patch on every device plays as well as none.",
+    "Linux: after a game, the launcher could stay on Playing..., and no click did anything. It comes back to life now.",
+    "Fullscreen with a resolution of another shape than your screen's, such as 2560 x 1440 on a wide 3440 x 1440 screen: the whole picture was stretched, menus and trackers too. It is now shown in the middle of the screen, with its own shape.",
+    "Choosing a file from a menu that had stopped the music (a picture for your shield, a music pack...) no longer brings the music back."
+   ],
+   "thanks": "Thank you to RudyXP5, neosephiroth and akiiwata for their reports, and to Beardmo, whose BeardBot found why the launcher stayed on Playing...",
+   "text": "Five corrections: a phone and a computer join each other again, the launcher comes back to life after a game on Linux, and a wide screen no longer stretches the picture. Playing together on several devices: a phone and a computer that have the same game join each other again. Since 1.14.0, one refused the other with Your game's data is not the same. The computer's launcher makes a small picture for its home page, a phone makes none, and that picture was compared too. Playing together, with a patch (a translation, for example) on one device only: the message now says which patch, and on which device to turn it on or off. The same patch on every device plays as well as none. Linux: after a game, the launcher could stay on Playing..., and no click did anything. It comes back to life now. Fullscreen with a resolution of another shape than your screen's, such as 2560 x 1440 on a wide 3440 x 1440 screen: the whole picture was stretched, menus and trackers too. It is now shown in the middle of the screen, with its own shape. Choosing a file from a menu that had stopped the music (a picture for your shield, a music pack...) no longer brings the music back. On the network, everyone needs the same version of Triforge: update every device to 1.15.2 before you play together. Thank you to RudyXP5, neosephiroth and akiiwata for their reports, and to Beardmo, whose BeardBot found why the launcher stayed on Playing..."
+  },
   {
    "date": "2027-01-02",
    "kind": "Release",
